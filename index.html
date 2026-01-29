@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marea Urbana</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Marea<span>Urbana</span></div>
+    <button class="cart-button" id="open-cart-button">
+      <span>Carrito</span>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Zapatillas de calidad para todos los días</h1>
+        <p>Elegí tu modelo y talle, hacé el pedido y coordinamos el envío por WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="products-section">
+      <h2>Nuestros modelos</h2>
+      <div class="products-grid" id="products-grid">
+        <!-- Productos cargados dinámicamente -->
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-overlay" id="cart-overlay" aria-hidden="true">
+    <div class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <header class="cart-header">
+        <h2 id="cart-title">Tu carrito</h2>
+        <button class="icon-button" id="close-cart-button" aria-label="Cerrar carrito">✕</button>
+      </header>
+
+      <div class="cart-body">
+        <ul class="cart-items" id="cart-items">
+          <!-- Ítems del carrito -->
+        </ul>
+        <p class="cart-empty" id="cart-empty-text">Tu carrito está vacío.</p>
+      </div>
+
+      <footer class="cart-footer">
+        <div class="cart-summary">
+          <span>Total:</span>
+          <span class="cart-total" id="cart-total">$0</span>
+        </div>
+        <button class="primary-button" id="checkout-button">Finalizar pedido por WhatsApp</button>
+      </footer>
+    </div>
+  </aside>
+
+  <template id="product-card-template">
+    <article class="product-card">
+      <div class="product-image-wrapper">
+        <img class="product-image" alt="" loading="lazy" />
+      </div>
+      <div class="product-info">
+        <h3 class="product-name"></h3>
+        <p class="product-description"></p>
+        <div class="product-footer">
+          <div class="product-price-and-size">
+            <span class="product-price"></span>
+            <select class="product-size-select">
+              <option value="">Talle</option>
+            </select>
+          </div>
+          <button class="secondary-button add-to-cart-button">Agregar</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

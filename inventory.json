@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Botines Futbol Rachel",
+    "description": "Para sacar ese espiritu goleador que tenes adentro loro",
+    "price": 40000,
+    "image": "./img/1.jpg",
+    "sizes": [
+      { "size": 38, "stock": 5 },
+      { "size": 39, "stock": 4 },
+      { "size": 40, "stock": 6 },
+      { "size": 41, "stock": 3 },
+      { "size": 42, "stock": 2 }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Selección Argentina",
+    "description": "Blancas, ideales para un look limpio como todo campeón del mundo.",
+    "price": 40000,
+    "image": "./img/2.jpg",
+    "sizes": [
+      { "size": 36, "stock": 2 },
+      { "size": 37, "stock": 3 },
+      { "size": 38, "stock": 4 },
+      { "size": 39, "stock": 4 },
+      { "size": 40, "stock": 3 }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Negras Catan",
+    "description": "Negro con detalles en gris, pensado para la noche y en robar.",
+    "price": 40000,
+    "image": "./img/3.jpg",
+    "sizes": [
+      { "size": 39, "stock": 3 },
+      { "size": 40, "stock": 3 },
+      { "size": 41, "stock": 3 },
+      { "size": 42, "stock": 3 }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Blanquitas",
+    "description": "Gris suave con suela clara, ultra combinable.",
+    "price": 40000,
+    "image": "./img/4.jpg",
+    "sizes": [
+      { "size": 37, "stock": 2 },
+      { "size": 38, "stock": 5 },
+      { "size": 39, "stock": 5 },
+      { "size": 40, "stock": 2 }
+    ]
+  }
+]
+
